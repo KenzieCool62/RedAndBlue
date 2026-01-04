@@ -1,0 +1,44 @@
+body {
+
+    color: black;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+#title {
+
+    font-weight: lighter;
+
+}
+
+section {
+
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+
+}
+
+
+#colorgame {
+
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;    
+
+
+}
+
+.horizontalDiv {
+
+    display: flex;
+    flex-direction: row;
+
+}
